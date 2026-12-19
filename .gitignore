@@ -1,0 +1,39 @@
+# Visual Studio 本地缓存
+.vs/
+ipch/
+
+# 编译输出目录
+x64/
+x86/
+Debug/
+Release/
+Win32/
+[Dd]ebug/
+[Rr]elease/
+
+# 中间文件
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.res
+*.recipe
+*.lastbuildstate
+*.tmp
+
+# 用户配置
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 可执行文件/动态库
+*.exe
+*.dll
+
+# 系统文件
+Thumbs.db
+Desktop.ini
